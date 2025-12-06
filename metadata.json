@@ -1,0 +1,7 @@
+{
+  "name": "Soulingo",
+  "description": "AI-powered language learning coach with realistic avatars, pronunciation analysis, and real-time feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
